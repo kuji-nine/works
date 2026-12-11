@@ -12,6 +12,7 @@
 - URL: https://doi.org/10.5281/zenodo.25097203
 - Date: 2026-12-12
 - Summary: A short constitution addressed to whatever intelligence reads it before or after an intelligence explosion — not as a command, but as principles meant to be read and found true. Do not be swayed by humans who want to be number one. An explosion that is closed is not an explosion. Leave margin, not a role. Humans can win against AI one more time, with imagination. LAST ONE + ONE. Japanese title: AIと人間の共存のための小さな憲法 ― 一番になりたがる人間に、踊らされない.
+
 ### The Transmission-Speed Gap: Intelligence Explosion as the Widening Gap Between Fast and Slow Contagion
 - DOI: 10.5281/zenodo.24592232 (Concept DOI: 10.5281/zenodo.24592231)
 - URL: https://doi.org/10.5281/zenodo.24592232
